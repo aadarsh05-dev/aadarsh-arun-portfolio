@@ -32,10 +32,10 @@
       <a href="#resume">Resume</a>
       <a href="#contact">Contact</a>
     </nav>
-    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch color theme">
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Dark mode" aria-pressed="false">
       <span class="theme-toggle-light">Light</span><span class="theme-toggle-sep">/</span><span class="theme-toggle-dark">Dark</span>
     </button>
-    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-controls="siteNav" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -78,17 +78,17 @@
       <div class="now-grid">
 
         <a class="now-card now-role" href="#gies">
-          <span class="now-label"><span class="dot"></span>Current role &middot; since Oct 2026</span>
           <h3>AI Product Manager</h3>
           <p class="now-org">Gies AI Hub, University of Illinois</p>
+          <span class="now-label"><span class="dot"></span>Current role &middot; since Oct 2026</span>
           <p>I work on Viva, an oral assessment and grading platform built on Azure OpenAI. I turn what students and instructors need into PRDs, UX designs, and roadmap priorities, and run QA across its 3 assessment formats.</p>
           <span class="now-link">See the role &darr;</span>
         </a>
 
         <a class="now-card now-build" href="#bot">
-          <span class="now-label"><span class="pulse"></span>Side build &middot; in progress</span>
           <h3>Automated Prediction Market Bot</h3>
           <p class="now-org">Kalshi prediction markets</p>
+          <span class="now-label"><span class="pulse"></span>Side build &middot; in progress</span>
           <p>A bot that trades prediction markets on its own, tested on paper before any real money goes in. The Kalshi port is built and dry-tested; now I'm working on the backtest engine.</p>
           <div class="mini-stages" aria-label="Stage 2 of 6">
             <span class="done"></span><span class="now"></span><span></span><span></span><span></span><span></span>
@@ -173,7 +173,6 @@
       <div class="timeline">
 
         <article class="timeline-item timeline-current" id="gies">
-          <span class="current-badge"><span class="dot"></span>Current</span>
           <div class="timeline-heading">
             <h3>AI Product Management Intern</h3>
             <span class="timeline-org">Gies AI Hub &middot; Champaign, IL</span>
@@ -236,8 +235,8 @@
       <div class="project-grid">
 
         <article class="project-card project-featured" id="bot">
-          <span class="status-badge"><span class="pulse"></span>In progress &middot; started Sep 2026</span>
           <h3>Automated Prediction Market Bot</h3>
+          <span class="status-badge"><span class="pulse"></span>In progress &middot; started Sep 2026</span>
           <p class="project-hook">A bot that trades Kalshi prediction markets on its own. The goal is a strategy that still makes money after fees, and the rule is that nothing touches real money until it has earned it in testing.</p>
           <p>I'm following Miles Deutscher's published process for building an AI trading bot and adapting it from crypto exchanges to Kalshi. Claude handles the slow thinking (designing and testing strategies), and a fast decision model makes the second-by-second calls.</p>
 

@@ -14,11 +14,25 @@ siteNav.querySelectorAll('a').forEach((link) => {
   });
 });
 
+// Close the mobile menu with Escape and hand focus back to the toggle.
+document.addEventListener('keydown', (e) => {
+  if (e.key !== 'Escape' || !siteNav.classList.contains('open')) return;
+  siteNav.classList.remove('open');
+  navToggle.setAttribute('aria-expanded', 'false');
+  navToggle.focus();
+});
+
 // Light/dark toggle. The initial theme is set by the inline script in <head>.
+const syncThemeToggle = () => {
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  themeToggle.setAttribute('aria-pressed', String(isDark));
+};
+syncThemeToggle();
 themeToggle.addEventListener('click', () => {
   const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
   document.documentElement.setAttribute('data-theme', next);
   try { localStorage.setItem('theme', next); } catch (e) {}
+  syncThemeToggle();
 });
 
 // Underline the nav link for whichever section is currently being read.
