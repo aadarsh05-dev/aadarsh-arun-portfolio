@@ -1,6 +1,5 @@
 const navToggle = document.getElementById('navToggle');
 const siteNav = document.getElementById('siteNav');
-const themeToggle = document.getElementById('themeToggle');
 
 navToggle.addEventListener('click', () => {
   const isOpen = siteNav.classList.toggle('open');
@@ -22,19 +21,6 @@ document.addEventListener('keydown', (e) => {
   navToggle.focus();
 });
 
-// Light/dark toggle. The initial theme is set by the inline script in <head>.
-const syncThemeToggle = () => {
-  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-  themeToggle.setAttribute('aria-pressed', String(isDark));
-};
-syncThemeToggle();
-themeToggle.addEventListener('click', () => {
-  const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-  document.documentElement.setAttribute('data-theme', next);
-  try { localStorage.setItem('theme', next); } catch (e) {}
-  syncThemeToggle();
-});
-
 // Underline the nav link for whichever section is currently being read.
 if ('IntersectionObserver' in window) {
   const links = new Map();
@@ -52,4 +38,41 @@ if ('IntersectionObserver' in window) {
   }, { rootMargin: '-45% 0px -50% 0px' });
 
   links.forEach((_, section) => observer.observe(section));
+}
+
+// Skill flowcharts: show one at a time. Without JS all of them stay visible.
+const flows = document.querySelector('.flows');
+if (flows) {
+  const tabs = flows.querySelector('.flow-tabs');
+  const show = (name) => {
+    flows.querySelectorAll('.flow').forEach((f) => f.classList.toggle('active', f.dataset.flow === name));
+    tabs.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.flow === name)));
+  };
+  tabs.addEventListener('click', (e) => {
+    const button = e.target.closest('button');
+    if (button) show(button.dataset.flow);
+  });
+  tabs.hidden = false;
+  flows.classList.add('tabbed');
+  show('morning');
+}
+
+// Fade content in as it scrolls into view. Skipped for visitors who ask for reduced motion.
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const items = document.querySelectorAll(
+    'main .split > div > *, main .split > :not(div), main .band > .wrap > h2, main .row, main .small-list li, ' +
+    'main .skills-title, main .skills-title ~ p, main .flows, .site-footer .wrap > *'
+  );
+  const reveal = new IntersectionObserver((entries) => {
+    entries.filter((entry) => entry.isIntersecting).forEach((entry, i) => {
+      entry.target.style.setProperty('--delay', `${Math.min(i, 6) * 80}ms`);
+      entry.target.classList.add('shown');
+      reveal.unobserve(entry.target);
+    });
+  }, { rootMargin: '0px 0px -40px 0px' });
+
+  items.forEach((item) => {
+    item.classList.add('reveal');
+    reveal.observe(item);
+  });
 }
