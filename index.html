@@ -12,12 +12,12 @@
 
 <header class="site-header">
   <div class="wrap header-inner">
-    <a href="#hero" class="brand">Aadarsh Arun</a>
+    <a href="index.html" class="brand">Aadarsh Arun</a>
     <nav class="site-nav" id="siteNav">
-      <a href="#pg">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#more">Projects</a>
-      <a href="#contact">Contact</a>
+      <a href="index.html" class="active" aria-current="page">Home</a>
+      <a href="experience.html">Experience</a>
+      <a href="built.html">Built</a>
+      <a href="about.html">About</a>
     </nav>
     <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-controls="siteNav" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -47,7 +47,7 @@
         </p>
       </div>
       <div class="now" id="gies">
-        <img class="gies-logo" src="assets/logos/gies.png" alt="Gies College of Business" width="444" height="40">
+        <div class="gies-lockup"><img class="gies-mark" src="assets/logos/block-i.png" alt="" width="68" height="98"><img class="gies-logo" src="assets/logos/gies.png" alt="Gies College of Business" width="444" height="40"></div>
         <h2>Gies AI Hub</h2>
         <p class="meta">AI Product Management Intern, October 2026 to present</p>
         <p>I work on Viva, an oral assessment and grading platform built on Azure OpenAI.</p>
@@ -61,205 +61,7 @@
     </div>
   </section>
 
-  <section id="pg" class="band paper">
-    <div class="wrap split">
-      <div>
-        <img class="pg-logo" src="assets/logos/pg.png" alt="" width="96" height="96">
-        <h2>Procter &amp; Gamble</h2>
-        <p class="meta">Product Supply Engineering Intern, Cincinnati, May to July 2026</p>
-        <ul>
-          <li>Built a self-service RAG assistant for the Air Care business. Tested 5 AI models over 4 iterations. It answers in about 30 seconds.</li>
-          <li>Planned a 10 SKU packaging rollout and rebuilt the Excel capacity model with AI agents, cutting projected costs about 20%.</li>
-          <li>Led lid-loading automation across 7 North American production lines with a 30+ person global team. Projected savings of $1.5M a year.</li>
-          <li>Redesigned the project delivery process after auditing 30 purchase orders, saving $250K per project.</li>
-        </ul>
-      </div>
-      <p class="figure"><span class="num">95%</span><span class="cap">FAQ accuracy on the Air Care assistant</span></p>
-    </div>
-  </section>
-
-  <section id="assistant" class="band navy">
-    <div class="wrap split">
-      <div>
-        <h2>AI executive assistant</h2>
-        <p class="meta">Personal project, built with Claude Code</p>
-        <p>I use it to manage classes, work, recruiting and side projects. It has 17 skills, which are written workflows that Claude follows using Gmail, Google Calendar and my notes.</p>
-        <ul>
-          <li>A scheduled cloud job plans my week every Sunday.</li>
-          <li>Reviewer agents check code changes before I commit.</li>
-          <li>Notes are stored as an Obsidian vault.</li>
-        </ul>
-      </div>
-      <div>
-        <p class="list-title">Public demo on GitHub</p>
-        <ul class="repo-links">
-          <li><a href="https://github.com/aadarsh05-dev/ai-workflow-system-demo" target="_blank" rel="noopener">System overview</a></li>
-          <li><a href="https://github.com/aadarsh05-dev/ai-workflow-system-demo/blob/HEAD/docs/wat-framework.md" target="_blank" rel="noopener">How it is structured</a></li>
-          <li><a href="https://github.com/aadarsh05-dev/ai-workflow-system-demo/blob/HEAD/skills/morning-briefing/SKILL.md" target="_blank" rel="noopener">Morning briefing skill</a></li>
-          <li><a href="https://github.com/aadarsh05-dev/ai-workflow-system-demo/blob/HEAD/skills/internship-finder/SKILL.md" target="_blank" rel="noopener">Internship finder skill</a></li>
-        </ul>
-        <p class="note">The live system is private because it runs on my personal data.</p>
-      </div>
-    </div>
-    <div class="wrap">
-      <div class="flows">
-        <h3 class="flows-title">How a few of the skills work</h3>
-        <div class="flow-tabs" role="group" aria-label="Choose a skill" hidden>
-          <button type="button" data-flow="morning" aria-pressed="false">Morning briefing</button>
-          <button type="button" data-flow="weekly" aria-pressed="false">Weekly planning</button>
-          <button type="button" data-flow="applications" aria-pressed="false">Application tracking</button>
-          <button type="button" data-flow="interview" aria-pressed="false">Interview prep</button>
-        </div>
-        <div class="flow" data-flow="morning">
-          <h3>Morning briefing</h3>
-          <ol>
-            <li><strong>Reads</strong><span>Gmail, Google Calendar and yesterday's notes</span></li>
-            <li><strong>Filters</strong><span>Application updates, deadlines and emails that need a reply</span></li>
-            <li><strong>Asks</strong><span>Short questions about anything it can't tell</span></li>
-            <li><strong>Returns</strong><span>A time-blocked plan and to-do list for the day</span></li>
-          </ol>
-        </div>
-        <div class="flow" data-flow="weekly">
-          <h3>Weekly planning</h3>
-          <ol>
-            <li><strong>Starts</strong><span>A scheduled cloud job every Sunday</span></li>
-            <li><strong>Reads</strong><span>Classes, meetings and due dates for the week</span></li>
-            <li><strong>Builds</strong><span>Work blocks around the fixed commitments</span></li>
-            <li><strong>Returns</strong><span>An updated calendar and a summary email</span></li>
-          </ol>
-        </div>
-        <div class="flow" data-flow="applications">
-          <h3>Application tracking</h3>
-          <ol>
-            <li><strong>Searches</strong><span>Gmail for application confirmations</span></li>
-            <li><strong>Extracts</strong><span>Company, role and date, flagging anything unclear</span></li>
-            <li><strong>Checks</strong><span>The tracker for duplicates</span></li>
-            <li><strong>Returns</strong><span>New rows in the tracker and a short summary</span></li>
-          </ol>
-        </div>
-        <div class="flow" data-flow="interview">
-          <h3>Interview prep</h3>
-          <ol>
-            <li><strong>Gathers</strong><span>The company, role, round and date</span></li>
-            <li><strong>Researches</strong><span>The company and what candidates report being asked</span></li>
-            <li><strong>Writes</strong><span>A role overview and prep plan</span></li>
-            <li><strong>Drills</strong><span>Practice questions across sessions</span></li>
-          </ol>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="bot" class="band paper">
-    <div class="wrap split">
-      <div>
-        <h2>Kalshi trading bot</h2>
-        <p class="meta">Personal project, September 2026 to present</p>
-        <p>An automated trading bot for Kalshi prediction markets, written in Python.</p>
-        <ul>
-          <li>Adapted an open-source crypto bot to the Kalshi API, including request signing and fee handling.</li>
-          <li>Built paper trading that only fills contracts that actually traded.</li>
-          <li>Ran 20+ strategy tests with data held out for validation.</li>
-        </ul>
-      </div>
-      <ul class="skill-names">
-        <li>Python</li>
-        <li>Kalshi API</li>
-        <li>Backtesting</li>
-        <li>Paper trading</li>
-      </ul>
-    </div>
-  </section>
-
-  <section id="entrecorps" class="band navy">
-    <div class="wrap split">
-      <div>
-        <h2>EntreCORPS</h2>
-        <p class="meta">Director of External Relations, consulting for startups</p>
-        <ul>
-          <li>Worked with 6 clients over 5 semesters.</li>
-          <li>Led the move to a forward deployed consulting model, with a 27 page proposal and 30 slide deck for Gies leadership.</li>
-          <li>Run 5+ programs a semester with product, startup and consulting groups, reaching 100+ people.</li>
-          <li>Directed 2 client projects as Senior Manager and organized 100+ coffee chats across 300+ candidates.</li>
-          <li>Led a 6 person team as Project Manager and grew a client's market reach about 15%.</li>
-        </ul>
-        <p class="note">Consultant (Aug 2024), Project Manager (Dec 2024), Senior Manager (May 2025), Director (Jan 2026).</p>
-      </div>
-      <img class="big-logo" src="assets/logos/entrecorps.jpg" alt="EntreCORPS logo" width="200" height="200">
-    </div>
-  </section>
-
-  <section id="experience" class="band paper">
-    <div class="wrap">
-      <h2>More experience</h2>
-      <div class="rows">
-        <article class="row">
-          <h3><img class="logo" src="assets/logos/product-space.jpg" alt="" width="72" height="72">Product Space</h3>
-          <div>
-            <p class="meta">Product Manager, August 2025 to present</p>
-            <p>A student organization at UIUC where students learn and practice product management.</p>
-            <p>Worked on the UIUC expansion of Storage Scholars, a student storage company. Interviewed 10+ users, found that outreach through student clubs got about 25% more responses, and presented a 4 week go-to-market plan to their CEO.</p>
-          </div>
-        </article>
-        <article class="row">
-          <h3><img class="logo" src="assets/logos/illinois-consulting-academy.jpg" alt="" width="72" height="72">Illinois Consulting Academy</h3>
-          <div>
-            <p class="meta">Member, January 2026 to present</p>
-            <p>A Gies College of Business program that trains students in consulting.</p>
-            <p>1 of 45 students selected. Case analysis and structured problem solving, plus Excel, SQL and Tableau.</p>
-          </div>
-        </article>
-        <article class="row">
-          <h3><img class="logo" src="assets/logos/phi-chi-theta.png" alt="" width="72" height="72">Phi Chi Theta</h3>
-          <div>
-            <p class="meta">Member, February 2025 to present. Former Bid Day and Special Events Chair</p>
-            <p>A co-ed professional business fraternity.</p>
-            <p>1 of 36 members selected from 500+ applicants. As chair, coordinated recruitment for 700+ potential new members and organized events with alumni.</p>
-          </div>
-        </article>
-        <article class="row">
-          <h3><img class="logo" src="assets/logos/portfoliopilot.png" alt="" width="72" height="72">PortfolioPilot</h3>
-          <div>
-            <p class="meta">Product Management Intern, January to May 2026</p>
-            <p>A fintech startup with an AI financial advisor for people who manage their own investments.</p>
-            <p>Ran onboarding usability tests, tracked 15+ UX bugs in Asana and prototyped fixes for 10+ onboarding issues. Made AI-generated content for the 3.0 launch.</p>
-          </div>
-        </article>
-      </div>
-      <p class="note">I also interned at RPS, an energy startup in Chicago, from May to August 2025. As an Energy Strategy Intern I worked directly with the CEO and wrote a 10+ page white paper and a 30+ slide investor deck on state energy regulation and grid technology, which led to 3 partnership opportunities.</p>
-    </div>
-  </section>
-
-  <section id="more" class="band paper">
-    <div class="wrap">
-      <h2>Other projects</h2>
-      <ul class="small-list">
-        <li><a href="https://www.youtube.com/@backpocketeconomics" target="_blank" rel="noopener">Backpocket Economics</a>: a YouTube channel explaining the economics behind everyday things, like Costco memberships and credit card cashback. I'm experimenting with how fast I can produce a video.</li>
-        <li><a href="https://github.com/aadarsh05-dev/internship-fit-eval" target="_blank" rel="noopener">Internship-fit screener</a>: a test of whether an AI rating internship postings agrees with my own ratings. Rewriting its instructions took agreement from 46% to 82% on 50 postings.</li>
-        <li><a href="https://ff-value-board.vercel.app" target="_blank" rel="noopener">Fantasy draft board</a>: a web app that ranks 220 NFL players across positions and tracks a fantasy football draft as it happens.</li>
-      </ul>
-      <h3 class="skills-title">Skills and certifications</h3>
-      <p>Python, SQL, Java, Claude Code, Vercel, Excel, PowerPoint, Tableau, Power BI, Figma, Magic Patterns, Lovable, Jira, Agile, PRDs.</p>
-      <p>Six Sigma Green Belt, Bloomberg Market Concepts, Spanish Seal of Biliteracy.</p>
-    </div>
-  </section>
-
 </main>
-
-<footer id="contact" class="band navy site-footer">
-  <div class="wrap">
-    <h2>Contact</h2>
-    <p>Outside of school: Chicago Bears, pickleball, Catan and Codenames.</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="mailto:aadarsh3@illinois.edu">aadarsh3@illinois.edu</a>
-      <a class="btn" href="resume/aadarsh-arun-resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
-    </div>
-    <p class="text-links">
-      <a href="https://linkedin.com/in/aadarsh-arun" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/aadarsh05-dev" target="_blank" rel="noopener">GitHub</a>
-    </p>
-  </div>
-</footer>
 
 <script src="app.js"></script>
 </body>

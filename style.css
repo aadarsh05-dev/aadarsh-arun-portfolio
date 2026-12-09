@@ -136,12 +136,16 @@ li::marker { color: var(--accent); }
   .flow li + li::after { top: auto; bottom: calc(100% + 4px); right: auto; left: 23px; border-top: 9px solid var(--orange); border-left: 6px solid transparent; border-right: 6px solid transparent; border-bottom: 0; }
 }
 
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
 /* ---------- hero ---------- */
-.hero { padding: 104px 0 112px; }
+.hero { padding: 104px 0 112px; min-height: calc(100vh - 65px); }
 .hero .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .hero h1 { margin-bottom: 28px; }
 .intro { font-size: 1.15rem; line-height: 1.6; max-width: 44ch; margin-bottom: 28px; }
-.gies-logo { display: block; width: min(100%, 340px); height: auto; margin-bottom: 28px; }
+.gies-lockup { display: flex; align-items: center; gap: 14px; margin-bottom: 28px; }
+.gies-mark { height: 48px; width: auto; flex: none; }
+.gies-logo { display: block; min-width: 0; width: min(100%, 320px); height: auto; }
 .now h2 { margin-bottom: 8px; }
 
 .actions { display: flex; flex-wrap: wrap; gap: 14px; margin: 28px 0 18px; }
@@ -205,3 +209,14 @@ strong { color: var(--ink); }
 }
 
 @media print { .reveal { opacity: 1; transform: none; } }
+
+/* Home fits one screen on laptops */
+@media (min-width: 861px) {
+  .hero { display: flex; align-items: center; padding: 40px 0; }
+  .hero .wrap { width: 100%; }
+  .hero .headshot { width: 112px; height: 112px; margin-bottom: 20px; }
+  .hero h1 { font-size: clamp(2.8rem, 4.4vw, 3.6rem); margin-bottom: 20px; }
+  .hero .intro { font-size: 1.05rem; max-width: 52ch; margin-bottom: 0; }
+  .hero .intro p { margin-bottom: 12px; }
+  .hero .actions { margin: 20px 0 14px; }
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Built | Aadarsh Arun</title>
+<meta name="description" content="What Aadarsh Arun has built: AI workflows, a trading bot, a video pipeline and tools from P&amp;G.">
+<link rel="preload" href="assets/fonts/schibsted-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tabs.css">
+</head>
+<body class="tabbed-page paper">
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="index.html" class="brand">Aadarsh Arun</a>
+    <nav class="site-nav" id="siteNav">
+      <a href="index.html">Home</a>
+      <a href="experience.html">Experience</a>
+      <a href="built.html" class="active" aria-current="page">Built</a>
+      <a href="about.html">About</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" type="button" aria-label="Menu" aria-controls="siteNav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+<div class="column">
+
+  <h1>What I've built</h1>
+  <p class="lead">Sixteen things so far. Most are workflows I use to run my week, and two came out of my summer at P&amp;G.</p>
+
+  <section aria-labelledby="assistant">
+    <h2 id="assistant">AI executive assistant <span>10 main workflows</span></h2>
+    <p>Runs on Claude Code, connected to Gmail, Google Calendar and my notes. The live version is private because it runs on my personal data. There is a <a href="https://github.com/aadarsh05-dev/ai-workflow-system-demo" target="_blank" rel="noopener">public demo on GitHub</a>.</p>
+    <ul class="built">
+      <li><h3>Morning briefing</h3><p>Reads email, calendar and yesterday's notes, then plans the day.</p></li>
+      <li><h3>End of day closeout</h3><p>Checks what got done against the plan and carries the rest to tomorrow.</p></li>
+      <li><h3>Weekly planner</h3><p>Rebuilds my work blocks around classes and meetings every Sunday, on its own.</p></li>
+      <li><h3>Internship finder</h3><p>Searches for new postings that fit my background.</p></li>
+      <li><h3>Startup finder</h3><p>Finds early-stage companies worth reaching out to.</p></li>
+      <li><h3>Application tracker</h3><p>Pulls applications out of Gmail into one list.</p></li>
+      <li><h3>Follow-up checker</h3><p>Shows which applications and messages need a nudge.</p></li>
+      <li><h3>Interview prep coach</h3><p>Researches the company and the round, then quizzes me.</p></li>
+      <li><h3>Homework tracker</h3><p>Collects due dates and exams across five classes.</p></li>
+      <li><h3>Industry brief</h3><p>A short daily read on tech, AI and business news, with a question to argue through.</p></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Bigger projects <span>4</span></h2>
+    <ul class="built">
+      <li><h3>Kalshi trading bot</h3><p>A Python bot for prediction markets, with paper trading, a dashboard and 20+ strategy tests.</p></li>
+      <li><h3><a href="https://www.youtube.com/@backpocketeconomics" target="_blank" rel="noopener">Video pipeline</a></h3><p>Python and Remotion code that takes a video from script to captions and upload. 5 published on Backpocket Economics.</p></li>
+      <li><h3>FAQ assistant at P&amp;G</h3><p>A RAG assistant for the Air Care business. 95% FAQ accuracy, answers in about 30 seconds.</p></li>
+      <li><h3>Capacity model at P&amp;G</h3><p>Rebuilt an Excel model with AI agents for a 10 SKU packaging rollout, cutting projected costs about 20%.</p></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="smaller">
+    <h2 id="smaller">Smaller builds <span>2</span></h2>
+    <ul class="built">
+      <li><h3><a href="https://github.com/aadarsh05-dev/internship-fit-eval" target="_blank" rel="noopener">Internship-fit screener</a></h3><p>Tests whether an AI rates postings the way I do. Better instructions took agreement from 46% to 82%.</p></li>
+      <li><h3><a href="https://ff-value-board.vercel.app" target="_blank" rel="noopener">Fantasy draft board</a></h3><p>Ranks 220 NFL players across positions and tracks a draft as it happens.</p></li>
+    </ul>
+  </section>
+
+</div>
+
+  <div class="band navy">
+    <div class="wrap">
+      <div class="flows">
+        <h3 class="flows-title">How a few of the skills work</h3>
+        <div class="flow-tabs" role="group" aria-label="Choose a skill" hidden>
+          <button type="button" data-flow="morning" aria-pressed="false">Morning briefing</button>
+          <button type="button" data-flow="weekly" aria-pressed="false">Weekly planning</button>
+          <button type="button" data-flow="applications" aria-pressed="false">Application tracking</button>
+          <button type="button" data-flow="interview" aria-pressed="false">Interview prep</button>
+        </div>
+        <div class="flow" data-flow="morning">
+          <h3>Morning briefing</h3>
+          <ol>
+            <li><strong>Reads</strong><span>Gmail, Google Calendar and yesterday's notes</span></li>
+            <li><strong>Filters</strong><span>Application updates, deadlines and emails that need a reply</span></li>
+            <li><strong>Asks</strong><span>Short questions about anything it can't tell</span></li>
+            <li><strong>Returns</strong><span>A time-blocked plan and to-do list for the day</span></li>
+          </ol>
+        </div>
+        <div class="flow" data-flow="weekly">
+          <h3>Weekly planning</h3>
+          <ol>
+            <li><strong>Starts</strong><span>A scheduled cloud job every Sunday</span></li>
+            <li><strong>Reads</strong><span>Classes, meetings and due dates for the week</span></li>
+            <li><strong>Builds</strong><span>Work blocks around the fixed commitments</span></li>
+            <li><strong>Returns</strong><span>An updated calendar and a summary email</span></li>
+          </ol>
+        </div>
+        <div class="flow" data-flow="applications">
+          <h3>Application tracking</h3>
+          <ol>
+            <li><strong>Searches</strong><span>Gmail for application confirmations</span></li>
+            <li><strong>Extracts</strong><span>Company, role and date, flagging anything unclear</span></li>
+            <li><strong>Checks</strong><span>The tracker for duplicates</span></li>
+            <li><strong>Returns</strong><span>New rows in the tracker and a short summary</span></li>
+          </ol>
+        </div>
+        <div class="flow" data-flow="interview">
+          <h3>Interview prep</h3>
+          <ol>
+            <li><strong>Gathers</strong><span>The company, role, round and date</span></li>
+            <li><strong>Researches</strong><span>The company and what candidates report being asked</span></li>
+            <li><strong>Writes</strong><span>A role overview and prep plan</span></li>
+            <li><strong>Drills</strong><span>Practice questions across sessions</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="column foot">
+  <a href="mailto:aadarsh3@illinois.edu">aadarsh3@illinois.edu</a>
+  <a href="https://linkedin.com/in/aadarsh-arun" target="_blank" rel="noopener">LinkedIn</a>
+  <a href="https://github.com/aadarsh05-dev" target="_blank" rel="noopener">GitHub</a>
+  <a href="resume/aadarsh-arun-resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
